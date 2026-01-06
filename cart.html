@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ChronoElite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>ChronoElite</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="cart.html" class="active">Cart <span id="cart-count-nav">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h1><i class="fas fa-shopping-cart"></i> Your Shopping Cart</h1>
+                <span id="item-count">0 items</span>
+            </div>
+
+            <div id="cart-content">
+                <!-- Cart will be loaded here -->
+                <div class="empty-cart" id="empty-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h2>Your cart is empty</h2>
+                    <p>Add some premium watches to your cart and they'll appear here.</p>
+                    <a href="index.html" class="btn-primary">Start Shopping</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChronoElite. All rights reserved. | <a href="index.html">Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cart data structure: [{watchId, quantity}, ...]
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let watchesData = [];
+
+        async function loadWatchesData() {
+            try {
+                const response = await fetch('watch-list.json');
+                watchesData = await response.json();
+                displayCart();
+            } catch (error) {
+                console.error('Error loading watches:', error);
+            }
+        }
+
+        function displayCart() {
+            const cartContent = document.getElementById('cart-content');
+            const cartCountNav = document.getElementById('cart-count-nav');
+            const itemCount = document.getElementById('item-count');
+            
+            // Filter watches that are in cart
+            const cartItems = cart.map(item => {
+                const watch = watchesData.find(w => w.id === item.watchId);
+                return { ...item, watch };
+            }).filter(item => item.watch); // Remove items if watch not found
+
+            // Update cart counts
+            const totalItems = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+            cartCountNav.textContent = totalItems;
+            itemCount.textContent = `${totalItems} item${totalItems !== 1 ? 's' : ''}`;
+
+            if (cartItems.length === 0) {
+                cartContent.innerHTML = `
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h2>Your cart is empty</h2>
+                        <p>Add some premium watches to your cart and they'll appear here.</p>
+                        <a href="index.html" class="btn-primary">Start Shopping</a>
+                    </div>
+                `;
+                return;
+            }
+
+            // Calculate totals
+            const subtotal = cartItems.reduce((sum, item) => 
+                sum + (item.watch.offer_price * item.quantity), 0);
+            const shipping = subtotal > 10000 ? 0 : 150;
+            const tax = Math.round(subtotal * 0.18);
+            const total = subtotal + shipping + tax;
+
+            cartContent.innerHTML = `
+                <div class="cart-grid">
+                    <div class="cart-items">
+                        ${cartItems.map((item, index) => `
+                            <div class="cart-item" data-id="${item.watchId}">
+                                <img src="static/images/${item.watch.image}" 
+                                     alt="${item.watch.name}" 
+                                     class="cart-item-image"
+                                     onerror="this.src='https://via.placeholder.com/120x120?text=Watch'">
+                                
+                                <div class="cart-item-details">
+                                    <h3>${item.watch.name}</h3>
+                                    <p class="watch-desc">${item.watch.description.substring(0, 100)}...</p>
+                                    <div class="cart-item-price">
+                                        ₹${item.watch.offer_price.toLocaleString()}
+                                    </div>
+                                    
+                                    <div class="quantity-controls">
+                                        <button class="quantity-btn" onclick="updateQuantity(${item.watchId}, -1)">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <input type="number" 
+                                               class="quantity-input" 
+                                               value="${item.quantity}" 
+                                               min="1" 
+                                               max="10"
+                                               onchange="updateQuantityInput(${item.watchId}, this.value)">
+                                        <button class="quantity-btn" onclick="updateQuantity(${item.watchId}, 1)">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                        <button class="remove-item" onclick="removeFromCart(${item.watchId})">
+                                            <i class="fas fa-trash"></i> Remove
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div class="cart-item-total">
+                                    <strong>₹${(item.watch.offer_price * item.quantity).toLocaleString()}</strong>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                    
+                    <div class="cart-summary">
+                        <h2>Order Summary</h2>
+                        
+                        <div class="summary-row">
+                            <span>Subtotal (${totalItems} items)</span>
+                            <span>₹${subtotal.toLocaleString()}</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span>${shipping === 0 ? 'FREE' : '₹' + shipping}</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>Tax (GST)</span>
+                            <span>₹${tax.toLocaleString()}</span>
+                        </div>
+                        
+                        <div class="summary-row total">
+                            <span>Total Amount</span>
+                            <span>₹${total.toLocaleString()}</span>
+                        </div>
+                        
+                        <div class="delivery-info" style="margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+                            <p><i class="fas fa-shipping-fast"></i> <strong>Free Shipping</strong> on orders above ₹10,000</p>
+                            <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #666;">
+                                <i class="fas fa-clock"></i> Estimated delivery: 3-5 business days
+                            </p>
+                        </div>
+                        
+                        <div class="cart-actions">
+                            <a href="checkout.html" class="btn-primary btn-large">
+                                <i class="fas fa-lock"></i> Proceed to Checkout
+                            </a>
+                            <a href="index.html" class="continue-shopping">
+                                <i class="fas fa-arrow-left"></i> Continue Shopping
+                            </a>
+                        </div>
+                        
+                        <div class="trust-badges" style="margin-top: 1.5rem;">
+                            <div class="trust-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure Checkout</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-undo"></i>
+                                <span>Easy Returns</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function updateQuantity(watchId, change) {
+            const itemIndex = cart.findIndex(item => item.watchId === watchId);
+            
+            if (itemIndex !== -1) {
+                const newQuantity = cart[itemIndex].quantity + change;
+                
+                if (newQuantity < 1) {
+                    removeFromCart(watchId);
+                    return;
+                }
+                
+                if (newQuantity > 10) {
+                    showNotification('Maximum quantity is 10 per item');
+                    return;
+                }
+                
+                cart[itemIndex].quantity = newQuantity;
+                saveCart();
+                displayCart();
+                showNotification('Cart updated');
+            }
+        }
+
+        function updateQuantityInput(watchId, value) {
+            const quantity = parseInt(value);
+            if (isNaN(quantity) || quantity < 1 || quantity > 10) {
+                displayCart(); // Reset to current value
+                showNotification('Please enter a valid quantity (1-10)');
+                return;
+            }
+            
+            const itemIndex = cart.findIndex(item => item.watchId === watchId);
+            if (itemIndex !== -1) {
+                cart[itemIndex].quantity = quantity;
+                saveCart();
+                displayCart();
+                showNotification('Cart updated');
+            }
+        }
+
+        function removeFromCart(watchId) {
+            if (confirm('Are you sure you want to remove this item from your cart?')) {
+                cart = cart.filter(item => item.watchId !== watchId);
+                saveCart();
+                displayCart();
+                showNotification('Item removed from cart');
+            }
+        }
+
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+            // Update cart count in all pages
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            // Dispatch event to update other pages
+            window.dispatchEvent(new CustomEvent('cartUpdated', { detail: totalItems }));
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.innerHTML = `
+                <i class="fas fa-check-circle"></i>
+                <span>${message}</span>
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => notification.remove(), 300);
+            }, 2000);
+        }
+
+        // Listen for cart updates from other pages
+        window.addEventListener('cartUpdated', (event) => {
+            if (document.getElementById('cart-count-nav')) {
+                document.getElementById('cart-count-nav').textContent = event.detail || 0;
+            }
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', loadWatchesData);
+    </script>
+</body>
+</html>

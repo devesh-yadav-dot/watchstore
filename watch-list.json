@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "name": " Rolex Original Watch Box",
+    "original_price": 3500,
+    "offer_price": 2800,
+    "image": "watch1.png",
+    "description": "Rolex Original Watch Box – Premium Packaging Edition | Authentic Style |Now available online on Zest Shop. Presenting the Rolex Original Watch Box – Premium Packaging Edition, crafted for collectors, watch enthusiasts, and sellers who want a luxury-grade presentation experience. This box offers refined detailing, crisp finishing, and an authentic-style design—perfect for showcasing premium watches or enhancing your gifting experience.",
+    "specs": " Rolex Original Watch Box – Premium Packaging Edition | Authentic Style  |Rolex Original Watch Box – Premium Packaging Edition | Authentic Style",
+    "features": ["Brand Style: Rolex (Original Box)","Type: Premium Watch Storage / Display Box","Inner Lining: Soft cushioning for watch protection","Outer Layer: Rolex-style premium box with sleeve","Use For: Display, gifting, collection, packaging"],
+    "images": {
+      "front": "watch1.png",
+      "side": "",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+      {"name": "Rajesh K.", "rating": 5, "comment": "Excellent quality! The box looks so real. People couldn't believe it."},
+      {"name": "Priya M.", "rating": 4, "comment": "Beautiful box. Gets compliments every time they see it."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": " Rolex Oyster Perpetual Day-Date Chocolate Dial First Copy Watch | Premium Replica",
+    "original_price":3500,
+    "offer_price": 2500,
+    "image": "watch2_front.png",
+    "description": "Rolex DateJust Oyster Perpetual First Copy Watch | Premium Replica Elevate your wristwear with the legendary elegance of the Rolex DateJust Oyster Perpetual – a true symbol of prestige and heritage. Now available online on Zest Shop, this 7AA first copy masterpiece combines timeless appeal with modern craftsmanship, delivering a premium luxury look without the premium price tag. Crafted with original-size proportions, pure stainless steel dial and case, and a heavy silver metal strap, this watch ensures comfort and confidence. The all-working 24-hour display with date indicator adds practicality to its striking appearance.",
+    "specs": "7AA Premium First Copy – Inspired by the classic Rolex DateJust, Quartz Movement – High-quality and non-comparable precision, Oyster Perpetual Original Size – Luxuriously accurate fit, 24-Hour Working with Date – Complete time-tracking functionality, Stainless Steel Dial & Case – Strong, sleek, and durable, Silver Metal Strap with Heavy Branding Lock – Elegant and reliable, Rolex Branding & Label – Iconic visual appeal, Comes with Rolex Brand Box – Perfect for gifting or collecting",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: DateJust Oyster Perpetual","Movement: Premium Quartz","Display: Analog, 24-hour with Date","Dial/Case Material: Pure Stainless Steel","Strap: Silver Metal with Heavy Branding Lock","Water Resistance: Splash-proof","Glass: Scratch-resistant mineral","Box: Included – Rolex Brand Name Box","Ideal For: Business wear, special occasions, everyday elegance"],
+    "images": {
+      "front": "watch2_front.png",
+      "side": "watch2_back.png",
+      "back": "watch2_side.png",
+      "wrist": "watch2_w.png"
+  },
+    "reviews": [
+        {"name": "Amit S.", "rating": 5, "comment": "Premium finish and solid build. Totally worth the price."},
+        {"name": "Neha R.", "rating": 5, "comment": "Looks classy and expensive. Perfect for gifting."}
+    ]
+  },
+  {
+    "id": 3,
+    "name": " Rolex Sky-Dweller First Copy Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3999,
+    "image": "watch3_front.png",
+    "description": "Rolex Sky-Dweller First Copy Watch | Premium Replica Now available online on Zest Shop, the Rolex Sky-Dweller First Copy Watch is a timeless masterpiece that merges classic style with premium automatic performance. Designed for men who value precision, class, and statement luxury, this watch features the iconic Rolex fluted bezel, a rich green dial, and a gold president chain that exudes sophistication.",
+    "specs": "Premium 7AAA First Copy replica of the Rolex Sky-Dweller Fully automatic movement with Japanese machinery Distinct green dial paired with gold president chain Durable stainless-steel body and heavy original lock High-end design perfect for both formal and luxury wear Symbol of status and precision craftsmanship",
+    "features": ["Brand: Rolex (7AAA Premium Collection)", "Model: Sky-Dweller","Case Shape: Round", "Band Material: Stainless Steel (Gold President Chain)", "Dial Color: Green" ,"Display Type: Analog", ",Dial Size: Slim-fit 12-hour display", "Movement: Automatic (Guaranteed Japanese Machinery)" ,"Lock Type: Heavy original clasp lock", "Package Includes: Rolex Branded Box", "Warranty: Seller’s warranty on machinery", "Occasion: Perfect for luxury, office, or casual wear", "Price: ₹3849/- Free Shipping"],
+    "images": {
+      "front": "watch3_front.png",
+      "side": "watch3_back.png",
+      "back": "watch3_side.png",
+      "wrist": "watch3_w.png"
+  },
+    "reviews": [
+    {"name": "Vikram P.", "rating": 4, "comment": "Very good quality. Packaging was neat and safe."},
+    {"name": "Sneha T.", "rating": 5, "comment": "Did not expect it to look this realistic. Loved it."}
+    ]
+  },
+  {
+    "id": 4,
+    "name": " Rolex Oyster Perpetual Date Just Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch4_front.png",
+    "description": "Rolex Oyster Perpetual Date First Copy Watch | Premium Replica Now available online, the Rolex Oyster Perpetual First Copy Watch is a timeless masterpiece that merges classic style with premium automatic performance. Designed for men who value precision, class, and statement luxury, this watch features the iconic Rolex fluted bezel, a rich green dial, and a gold president chain that exudes sophistication.",
+    "specs": "Premium 7AAA First Copy replica of the Rolex Oyster Fully automatic movement with Japanese machinery Distinct green dial paired with gold president chain Durable stainless-steel body and heavy original lock High-end design perfect for both formal and luxury wear Symbol of status and precision craftsmanship",
+    "features": ["Brand: Rolex (7AAA Premium Collection)", "Model: Oyster Perpetual","Case Shape: Round", "Band Material: Stainless Steel (Gold President Chain)", "Dial Color: White" ,"Display Type: Analog", ",Dial Size: Slim-fit 12-hour display", "Movement: Automatic (Guaranteed Japanese Machinery)" ,"Lock Type: Heavy original clasp lock", "Package Includes: Rolex Branded Box", "Warranty: Seller’s warranty on machinery", "Occasion: Perfect for luxury, office, or casual wear", "Price: ₹3849/- Free Shipping"],
+    "images": {
+      "front": "watch4_front.png",
+      "side": "watch4_back.png",
+      "back": "watch4_side.png",
+      "wrist": "watch4_w.png"
+  },
+    "reviews": [
+  {"name": "Anjali D.", "rating": 5, "comment": "Everyone thought it was an original premium box."},
+  {"name": "Kunal B.", "rating": 5, "comment": "Superb craftsmanship. Looks amazing in hand."}
+    ]
+  },
+  {
+    "id": 5,
+    "name": " Rolex Submariner Handcrafted First Copy Watch | Rajwadi Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch5_front.png",
+    "description": "Rolex Submariner Handcrafted First Copy Watch | Premium Replica Now available online, the Submariner Handcrafted First Copy Watch is a timeless masterpiece that merges classic style with premium automatic performance. Designed for men who value precision, class, and statement luxury, this watch features the iconic Rolex fluted bezel, a rich green dial, and a gold president chain that exudes sophistication.",
+    "specs": "Premium 7AAA First Copy replica of the Rolex Submariner Handcrafted Fully automatic movement with Japanese machinery Distinct green dial paired with gold president chain Durable stainless-steel body and heavy original lock High-end design perfect for both formal and luxury wear Symbol of status and precision craftsmanship",
+    "features": ["Brand: Rolex (7AAA Premium Collection)", "Model: Submariner Handcrafted","Case Shape: Round", "Band Material: Stainless Steel (Gold President Chain)", "Dial Color: Deep Green" ,"Display Type: Analog", ",Dial Size: Slim-fit 12-hour display", "Movement: Automatic (Guaranteed Japanese Machinery)" ,"Lock Type: Heavy original clasp lock", "Package Includes: Rolex Branded Box", "Warranty: Seller’s warranty on machinery", "Occasion: Perfect for luxury, office, or casual wear", "Price: ₹3849/- Free Shipping"],
+    "images": {
+      "front": "watch5_front.png",
+      "side": "watch5_back.png",
+      "back": "watch5_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+        {"name": "Pooja V.", "rating": 4, "comment": "Good quality and stylish look. Happy with the purchase."},
+        {"name": "Sandeep N.", "rating": 5, "comment": "Honestly impressed by the detailing."}
+    ]
+  },
+  {
+    "id": 6,
+    "name": " Hand Engraved Rolex Watch India | Gothic First Copy | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch6_front.png",
+    "description": "Gothic Luxury with Hand Engraved Rolex First Copy Watch Introducing the Hand Engraved Rolex Watch, a masterpiece of gothic elegance and bold craftsmanship. This 7A premium first copy combines dark sophistication with exceptional attention to detail, designed exclusively for men who want to stand out. Featuring a golden two-tone strap, black engraved dial, and a solid quartz movement, this watch offers accurate timekeeping with a distinctive look. The 38mm case and 12mm thickness provide bold style without compromising comfort. An anti-reflective sapphire glass enhances the dial’s visibility, while the heavy butterfly lock ensures a secure fit. Every element is crafted for maximum impact—from the luxurious finish to the gothic aesthetic. Ideal for formal occasions or unique style statements.",
+    "specs": "Brand: Rolex (7A First Copy) Model: Hand Engraved Gothic Edition Dial Color: Black Movement Type: Quartz Display Type: Analog with Date Case Diameter: 38mm Case Thickness: 12mm Strap: Golden Two-Tone Stainless Steel Glass: Anti-Reflective Sapphire Package Includes: 1 Watch Ideal For: Gothic fashion, special events, gifting",
+    "features": ["7A First Copy – Premium replica of hand engraved Rolex","Quartz Movement – Accurate & reliable performance","Gothic Design – Black dial with intricate detailing","Gold Two-Tone Band – Eye-catching and luxurious","Sapphire Glass & Date Display – Clear and functional","Heavy Butterfly Lock – Secure and comfortable fit"],
+    "images": {
+      "front": "watch6_front.png",
+      "side": "watch6_back.png",
+      "back": "watch6_side.png",
+      "wrist": "watch6_w.png"
+  },
+    "reviews": [
+ {"name": "Ritu A.", "rating": 5, "comment": "Perfect for display. Feels very premium."},
+  {"name": "Manish G.", "rating": 4, "comment": "Nice product. Box looks authentic."}
+    ]
+  },
+  {
+    "id": 7,
+    "name": " Rolex Full Black Yacht-Master First Copy Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch7_front.png",
+    "description": "Experience the elegance and sophistication of Rolex with our vintage first copy watches. Designed to replicate the original models, these timepieces offer unmatched craftsmanship, style, and durability at a fraction of the cost. Whether you’re looking for a sporty Rolex Daytona, a classic Rolex Submariner, or an elegant Rolex Datejust, our first copy collection ensures you get the luxury feel without the premium price.",
+    "specs": "Premium 7AAA First Copy replica of the Rolex Yacht-Master Fully automatic movement with Japanese machinery Distinct black dial paired with gold president chain Durable stainless-steel body and heavy original lock High-end design perfect for both formal and luxury wear Symbol of status and precision craftsmanship",
+    "features": ["High-quality first copy watches with premium craftsmanship","Durable stainless steel case and scratch-resistant glass","Japanese Quartz movement for precise timekeeping","Available in various Rolex-inspired models","Water-resistant design for daily wear","Comfortable and adjustable strap options"],
+    "images": {
+      "front": "watch7_front.png",
+      "side": "watch7_back.png",
+      "back": "watch7_w.png",
+      "wrist": ""
+  },
+    "reviews": [
+{"name": "Kavita L.", "rating": 5, "comment": "Bought it as a gift and they loved it."},
+  {"name": "Arjun H.", "rating": 5, "comment": "Top-notch quality. Would recommend."}
+    ]
+  },
+  {
+    "id": 8,
+    "name": " Rolex Silver Diamond First Copy Watch | Date & Quartz | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch8_front.png",
+    "description": "Luxury Shine with Rolex Silver Diamond First Copy | The Rolex Silver Diamond Men’s Watch combines classic elegance with luxurious sparkle. Designed with a silver diamond-studded dial and premium quartz movement, this 7A first copy Rolex is perfect for those who seek a bold, stylish look at a budget-friendly price. With its sapphire glass, date function, and metal diamond bracelet, this watch makes a strong statement, ideal for parties, formal events, or everyday luxury wear. Comes in a Rolex-printed box for a premium unboxing experience.",
+    "specs": "7AA First Copy – Quality replica with stunning diamond details, Silver Diamond Dial – Eye-catching and elegant, Sapphire Glass – Scratch-resistant and durable, Metal Diamond Bracelet – Stylish and luxurious design, Rolex Printed Box – Perfect for gifting or personal use",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Date","Gender: Men’s","Dial: Silver Diamond","Bracelet: Metal Diamond Silver","Movement Type: Quartz","Display Type: Analog with Working Date","Glass: Sapphire Crystal","Package Includes: 1 Watch with Rolex Printed Box","Ideal For: Luxury wear, events, daily use"],
+    "images": {
+      "front": "watch8_front.png",
+      "side": "watch8_back.png",
+      "back": "watch8_side.png",
+      "wrist": "watch8_w.png"
+  },
+    "reviews": [
+{"name": "Shreya C.", "rating": 4, "comment": "Very elegant design. Slightly exceeded expectations."},
+  {"name": "Deepak R.", "rating": 5, "comment": "Looks original at first glance. Great work."}
+    ]
+  },
+  {
+    "id": 9,
+    "name": " Rolex Logo Rotating Gold First Copy Watch | Diamond Style | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch9_front.png",
+    "description": "Prestige & Power with Rolex Logo Rotating Gold First Copy. The Rolex Logo Rotating Gold Men’s Watch is the symbol of power, luxury, and high status. Crafted with full diamond detailing and a premium analog design, this 7AA first copy model delivers the iconic Rolex prestige at an unbeatable value. With a rotating Rolex logo, working 12-hour analog, and original quartz movement, this timepiece from the President’s Collection combines bold elegance and technical precision. Whether you’re leading the boardroom or making a statement at an event, this watch commands respect.",
+    "specs": "Brand: Rolex (7AA First Copy), Model: Logo Rotating Gold, Dial Size: 41mm, Display Type: Analog (12-Hour Working), Dial Color: Silver White Zoom Dial, Strap: 3-Link Stainless Steel Full Diamond Gold Bracelet, Lock Type: Heavy Push & Pick Lock, Movement Type: Original Quartz, Special Features: Rotating Rolex Logo, Royal Radium Figures, Package Includes: 1 Watch, Ideal For: Premium events, daily wear, gifting, collectors",
+    "features": ["7AA Premium First Copy – Inspired by the Rolex President’s Collection", "Original Quartz Movement – Smooth and precise timekeeping", "Rotating Rolex Logo – Unique and luxurious design feature", "Silver White Zoom Dial – Sharp, stylish, and legible", "Full Diamond Gold Bracelet – Heavy 3-link stainless steel build","Prestigious Look – Ultimate status symbol at a fraction of the cost"],
+    "images": {
+      "front": "watch9_front.png",
+      "side": "watch9_back.png",
+      "back": "watch9_side.png",
+      "wrist": "watch9_w.png"
+  },
+    "reviews": [
+ {"name": "Meena S.", "rating": 4, "comment": "Nice box and sturdy material."},
+  {"name": "Rahul M.", "rating": 5, "comment": "Friends were shocked when they saw it."}
+    ]
+  },
+  {
+    "id": 10,
+    "name": " Rolex Super Slim Diamond Dial First Copy Watch | Order in India | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch10_front.png",
+    "description": "Elegant Style with Rolex Super Slim Diamond Dial First Copy. Introducing the Rolex Super Slim Men’s Watch, a luxurious timepiece crafted for those who love refined design. Featuring a square dial, diamond-studded bezel and chain, and Arabic numeral markers, this 7AA premium replica brings unmatched class to your wrist. Built with gold tone stainless steel, a working date feature, and high-end quartz machinery, this exclusive wristwear blends traditional craftsmanship with modern styling. Whether for daily wear or special occasions, it delivers elegance without compromise.",
+    "specs": "7AA Premium First Copy – Rolex luxury replica. Super Slim Square Dial – Diamond-studded and elegant. Arabic Figures & Working Date – Unique design touch. Quartz Movement – High-end Japanese mechanism. Gold Tone Stainless Steel Chain – Durable & eye-catching. Includes Rolex Box – Perfect for gifting or personal use",
+    "features": ["Brand: Rolex (7AA First Copy)", "Model: Super Slim", "Movement Type: Quartz", "Display Type: Analog (12-hour)", "Dial Shape: Square with diamond dial", "Bezel & Strap: Diamond-studded, Gold Tone Stainless Steel", "Package Includes: 1 Watch, Rolex Brand Box", "Ideal For: Exclusive wear, parties, festive occasions"],
+    "images": {
+      "front": "watch10_front.png",
+      "side": "watch10_back.png",
+      "back": "watch10_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+ {"name": "Nisha P.", "rating": 5, "comment": "Amazing finish. Totally satisfied."},
+  {"name": "Tarun K.", "rating": 4, "comment": "Good quality box for the price."}
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Trendy Rolex Oyster Perpetual Date Sky Blue Dial Watch For Men | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch11_front.png",
+    "description": "Elevate your style with this men’s watch, a perfect blend of sophistication and sporty design. This timepiece is the ideal accessory for those seeking a refined yet dynamic look. Cleaning: Gently wipe the watch with a soft, dry cloth to keep it clean. Protection: Avoid exposure to extreme temperatures, excessive moisture, or direct sunlight. Storage: When not in use, store the watch in a protective case to maintain its condition. Additional Information: Men’s wristwatches make excellent gifts for special occasions. They combine style with practicality, offering a timeless way to celebrate important moments and relationships with elegance and functionality",
+    "specs": "7AA Premium First Copy – Rolex luxury replica of Oyster Sky Blue Dial – Diamond-studded and elegant. Arabic Figures & Working Date – Unique design touch. Quartz Movement – High-end Japanese mechanism. Gold Tone Stainless Steel Chain – Durable & eye-catching. Includes Rolex Box – Perfect for gifting or personal use",
+    "features": ["Brand: Rolex (7AA First Copy)", "Model: Super Slim", "Movement Type: Quartz", "Display Type: Analog (12-hour)", "Dial Shape: Square with diamond dial", "Bezel & Strap: Diamond-studded, Gold Tone Stainless Steel", "Package Includes: 1 Watch, Rolex Brand Box", "Ideal For: Exclusive wear, parties, festive occasions"],
+    "images": {
+      "front": "watch11_front.png",
+      "side": "watch11_back.png",
+      "back": "watch11_side.png",
+      "wrist": "watch11_w.png"
+  },
+    "reviews": [
+ {"name": "Isha J.", "rating": 5, "comment": "Looks luxurious and well-made."},
+  {"name": "Mohit S.", "rating": 5, "comment": "Exceeded expectations. Very realistic."}
+    ]
+  },
+  {
+    "id": 12,
+    "name": " Rolex Daytona First Copy Watch | Premium Chronograph | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch12_front.png",
+    "description": "Timeless Precision with Rolex Daytona First Copy. The Rolex Daytona Men’s Watch is a bold statement of style, precision, and class. Designed with a 12-hour slim-fit dial, black fibre strap, and fully functional chronograph, this 7A first copy timepiece brings the luxury of Rolex craftsmanship at a pocket-friendly price. With quartz movement, heavy lock, and high-end battery-operated machine, it ensures durability, comfort, and performance. Whether it’s for daily wear or a formal occasion, the Rolex Daytona replica delivers iconic style.",
+    "specs": "7A First Copy Quality – Premium replica of the Rolex Daytona. Chronograph Functionality – For precise elapsed time tracking. Quartz Movement – Ensures accurate timekeeping. Analog Display – Sleek and classic round dial. Slim Fit Dial – Stylish and modern 12-hour format. Black Fibre Strap – Durable and contemporary look. Heavy Lock & Rolex Branding – Premium finish and secure fit. Includes Rolex Brand Box – Perfect for gifting or collection",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Daytona","Movement Type: Quartz","Display Type: Analog","Strap Material: Black Fibre","Case Shape: Round","Chronograph: Working","Dial Format: 12-Hour Slim Fit","Lock Type: Heavy Original Lock","Machine: High-End Battery Operated","Back: Rolex Signature Engraved","Package Includes: 1 Watch + Rolex Brand Box","Ideal For: Men, formal wear, luxury gifting"],
+    "images": {
+      "front": "watch12_front.png",
+      "side": "watch12_back.png",
+      "back": "watch12_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+      {"name": "Simran W.", "rating": 4, "comment": "Clean design and good weight."},
+  {"name": "Yash R.", "rating": 5, "comment": "Solid product. No complaints."}
+    ]
+  },
+  {
+    "id": 13,
+    "name": " Rolex Cosmograph Daytona Platinum Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch13_front.png",
+    "description": "Elite  Elegance  with  Rolex  DateJust  First  Copy  for  Her. Elevate  your  style  with  the  Rolex  DateJust  for  Women  from  our  7AA  Collection ,  crafted  for  those  who  admire  iconic  luxury  and  unmatched  precision.  Designed  in  the  original  size  with  all  working  24- hour  timing  and  a  date  indicator ,  this  stunning  timepiece  brings  a  premium  look  to  your  wrist . Made  with  pure  stainless  steel ,  a  heavy  branding  lock ,  and  Rolex  label ,  this  first  copy  watch  mirrors  the  elite  charm  of  the  original  DateJust.  Powered  by  high- quality  quartz  movement ,  it’s  built  for  fashion- forward  women  who  love  dependable  elegance. ",
+    "specs": "7AA  First  Copy  –  High- quality  replica  of  the  iconic  Rolex  DateJust, All  Working  Features  –  24- hour  timing &  date  indicator, Quartz  Movement  –  Premium,  non- comparable  accuracy, Original  Size  –  Perfect  fit  for  women, Stainless  Steel  Case &  Metal  Belt  –  Durable,  stylish  finish, Heavy  Branding  Lock &  Rolex  Label  –  Elite  design  touches, Free  Shipping  –  No  extra  delivery  charges, Comes  with  Rolex  Branded  Box  –  Premium  unboxing  experience ",
+    "features": ["Brand:  Rolex ( 7AA  First  Copy)", "Model:  DateJust  Oyster  Perpetual ( For  Women) ", "Display  Type:  Analog  with  24- hour &  Date  Function ", "Movement  Type:  Quartz","Strap:  Stainless  Steel  Metal  Belt" ,"Lock  Type:  Heavy  Branding  Lock ", "Box:  Included  with  Rolex  branding ","Ideal  For:  Daily  wear,  office,  gifts,  special  occasions " ,"Package  Includes:  1  Watch +  Box "],
+    "images": {
+      "front": "watch13_front.png",
+      "side": "watch13_back.png",
+      "back": "watch13_side.png",
+      "wrist": "watch13_w.png"
+  },
+    "reviews": [
+{"name": "Ayesha F.", "rating": 5, "comment": "Loved the premium feel of the box."},
+  {"name": "Nitin V.", "rating": 4, "comment": "Looks authentic. Quality is nice."}
+    ]
+  },
+  {
+    "id": 14,
+    "name": " Rolex Diomond Eye Tiger Men’s Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch14_front.png",
+    "description": "Discover the exclusive Rolex Eye Tiger watch, a masterpiece blending iconic Rolex craftsmanship with unique design. Elevate your collection with this luxurious timepiece, perfect for watch enthusiasts and collectors seeking rarity and style.",
+    "specs": "Men’s Watch, Brand : Rolex, Model: Eye Tiger, Movement Type: Quartz, Display Type: Analog, Package Contains: 1 Piece of Watch, Pan India Delivery",
+    "features": ["Movement Type: Quartz","Display Type: Analog"],
+    "images": {
+      "front": "watch14_front.png",
+      "side": "watch14_back.png",
+      "back": "watch14_side.png",
+      "wrist": "watch14_w.png"
+  },
+    "reviews": [
+  {"name": "Rashmi D.", "rating": 5, "comment": "Perfect box for showcasing."},
+  {"name": "Aditya P.", "rating": 5, "comment": "Very realistic look. Well done."}
+    ]
+  },
+  {
+    "id": 15,
+    "name": " Rolex Zoom Diamond First Copy Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch15_front.png",
+    "description": "The Rolex Zoom Diamond Men’s Watch is a masterpiece of elegance and sophistication. Featuring a gold bracelet and dial, high-quality quartz movement, and sapphire glass, this watch offers a luxurious look at an affordable price. Crafted as a 7A first copy, this timepiece replicates the premium design and durability of the original Rolex Zoom Diamond, making it perfect for formal occasions and everyday wear.",
+    "specs": "Premium 7A First Copy – High-quality replica of the Rolex Zoom Diamond. Quartz Movement – Ensures precise timekeeping. Gold Dial & Bracelet – Elegant and timeless design. Sapphire Glass – Scratch-resistant for long-lasting clarity. Affordable Luxury – Get a premium look without the high price",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Zoom Diamond","Gender: Men’s","Quality: 7A","Bracelet: Gold","Dial: Gold","Movement Type: Quartz","Case Diameter: 40mm","Case Thickness: 12mm","Glass: Sapphire","Luxury Watch Style","Package Includes: 1 Watch","Ideal For: Office wear, parties, special occasions"],
+    "images": {
+      "front": "watch15_front.png",
+      "side": "watch15_back.png",
+      "back": "watch15_side.png",
+      "wrist": "watch15_w.png"
+  },
+    "reviews": [
+  {"name": "Pankaj S.", "rating": 4, "comment": "Good finishing and sturdy build."},
+  {"name": "Sonal K.", "rating": 5, "comment": "Everyone asked where I bought it from."}
+    ]
+  },
+  {
+    "id": 16,
+    "name": " Rolex Daytona Green Dial First Copy | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch16_front.png",
+    "description": "Timeless Prestige with Rolex Daytona Green Dial First Copy. Step into luxury with the Rolex Daytona Gold Green Dial Watch from our 7AA Premium Collection. Designed with a bold 42mm dial, this high-quality first copy features a working chronograph, 24-hour counter, and gold stainless steel finish—perfect for all occasions, whether casual or professional. The gold bezel with green dial, paired with a smart-fit strap and screw-down branding lock, adds to the watch’s rich appeal. Powered by premium chronograph machinery, this model offers elegance and functionality in one iconic timepiece.",
+    "specs": "7AA Premium First Copy – Elite replica of Rolex Daytona. Working Chronograph – Includes stopwatch and 24-hour dial. 42mm Dial Size – Bold and professional appearance. Gold Stainless Steel Case – With green dial for luxury look. Smart Fit Strap – With 3-point adjustment and original branding. Heavy Quality Build – With screw-lock crown and chronograph",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: Daytona Exclusive","Dial Size: 42mm","Dial Color: Green with gold bezel","Movement Type: Premium Chronograph (Analog)","Strap Material: Gold Stainless Steel","Display Type: Analog, 12-hour & 24-hour counters", "Water Resistance: Yes","Package Includes: 1 Watch, Premium Hard Leather Box","Ideal For: Events, office wear, formal and high-end use"],
+    "images": {
+      "front": "watch16_front.png",
+      "side": "watch16_back.png",
+      "back": "watch16_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+{"name": "Harsh T.", "rating": 4, "comment": "Nice box, looks premium enough."},
+  {"name": "Bhavya R.", "rating": 5, "comment": "Loved the attention to detail."}
+    ]
+  },
+  {
+    "id": 17,
+    "name": " Rolex Rainbow Daytona | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch17_front.png",
+    "description": "Bold Luxury with Rolex Rainbow Daytona First Copy, The Rolex Rainbow Daytona from the 7AA Premium Collection is a dazzling expression of luxury and precision. Built for men who embrace bold design and performance, this timepiece features a working chronograph, 12-hour analog with 24-hour and date counters, and a rainbow bezel set against a silver stainless steel dial. Crafted with a smart-fit metal strap, 3-point adjustment, and original branding on both strap and dial, it pairs professional class with everyday sophistication. With water resistance and premium stopwatch chronograph machinery, this replica stands out in both style and strength.",
+    "specs": "7AA Premium First Copy – Rolex Rainbow Daytona replica. Working Chronograph – Includes 12-hour, 24-hour, and date counters. Rainbow Bezel – Distinctive and vibrant look. Silver Stainless Steel Dial – Classic luxury finish. Smart Fit Strap – Adjustable for comfort. Original Branding & Secure Lock – Branded screw-down lock system. Water Resistant – For everyday durability. Heavy Chronograph Machinery – High-quality replica build",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: Rainbow Daytona","Display: 12-hour Analog with Working Chronograph","Counters: 24-Hour & Date","Dial: Silver Stainless Steel","Bezel: Rainbow Color Design","Strap: Smart-Fit Metal Strap with 3-Point Adjustment","Lock: Screw Down Branded Lock","Package Includes: 1 Watch","Ideal For: Parties, events, office wear, premium gifting"],
+    "images": {
+      "front": "watch17_front.png",
+      "side": "watch17_back.png",
+      "back": "watch17_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+ {"name": "Akash N.", "rating": 5, "comment": "Really impressive quality."},
+  {"name": "Juhi M.", "rating": 4, "comment": "Looks good and feels durable."}
+    ]
+  },
+  {
+    "id": 18,
+    "name": " Rolex Daytona Rainbow | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch18_front.png",
+    "description": "Bold Luxury with Rolex Rainbow Daytona First Copy, The Rolex Rainbow Daytona from the 7AA Premium Collection is a dazzling expression of luxury and precision. Built for men who embrace bold design and performance, this timepiece features a working chronograph, 12-hour analog with 24-hour and date counters, and a rainbow bezel set against a silver stainless steel dial. Crafted with a smart-fit metal strap, 3-point adjustment, and original branding on both strap and dial, it pairs professional class with everyday sophistication. With water resistance and premium stopwatch chronograph machinery, this replica stands out in both style and strength.",
+    "specs": "7AA Premium First Copy – Rolex Rainbow Daytona replica. Working Chronograph – Includes 12-hour, 24-hour, and date counters. Rainbow Bezel – Distinctive and vibrant look. Silver Stainless Steel Dial – Classic luxury finish. Smart Fit Strap – Adjustable for comfort. Original Branding & Secure Lock – Branded screw-down lock system. Water Resistant – For everyday durability. Heavy Chronograph Machinery – High-quality replica build",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: Rainbow Daytona","Display: 12-hour Analog with Working Chronograph","Counters: 24-Hour & Date","Dial: Silver Stainless Steel","Bezel: Rainbow Color Design","Strap: Smart-Fit Metal Strap with 3-Point Adjustment","Lock: Screw Down Branded Lock","Package Includes: 1 Watch","Ideal For: Parties, events, office wear, premium gifting"],
+    "images": {
+      "front": "watch18_front.png",
+      "side": "watch18_back.png",
+      "back": "watch18_side.png",
+      "wrist": "watch18_w.png"
+  },
+    "reviews": [
+{"name": "Saurabh G.", "rating": 5, "comment": "Worth every rupee."},
+  {"name": "Preeti S.", "rating": 5, "comment": "Very elegant and classy box."}
+    ]
+  },
+  {
+    "id": 19,
+    "name": " Rolex Silver and Gold Copy Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch19_front.png",
+    "description": "Timeless Craftsmanship with Rolex Silver & Gold Automatic First Copy. The Rolex Fully Automatic Silver & Gold Men’s Watch is a perfect combination of classic elegance and cutting-edge engineering. With its round dial, iconic silver-golden design, and slim fit analog display, this timepiece offers an elevated wrist presence for those who value style and substance. Designed as a 7A first copy, it features original-style automatic machinery, a black dial, and an open-back cover, reflecting the beauty of high-end Rolex craftsmanship at an affordable price.",
+    "specs": "7A First Copy – High-grade replica of the classic Rolex model. Fully Automatic Movement – Smooth, self-winding precision. Analog Display with Slim Fit Dial – Classic and elegant.Silver-Golden Chain & Case – Iconic and stylish. Black Dial & Open-Back Cover – Premium finishing. Affordable Luxury – Look and feel like royalty without overspending",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Fully Automatic Silver & Gold","Movement Type: Fully Automatic","Display Type: Analog (12 hr slim fit dial)","Case Shape: Round","Dial Color: Black","Strap Material: Silver-Golden Chain","Case Material: Silver-Golden","Back Cover: Rolex open-back with visible machinery","Package Includes: 1 Watch","Ideal For: Office wear, celebrations, luxury styling"],
+    "images": {
+      "front": "watch19_front.png",
+      "side": "watch19_back.png",
+      "back": "watch19_side.png",
+      "wrist": "watch19_w.png"
+  },
+    "reviews": [
+ {"name": "Ravi C.", "rating": 4, "comment": "Nice product. Delivered safely."},
+  {"name": "Aarushi J.", "rating": 5, "comment": "Looks just like a high-end box."}
+    ]
+  },
+  {
+    "id": 20,
+    "name": " Rolex Datejust First Copy Watch | Premium Replica Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch20_front.png",
+    "description": "The Rolex Eye Tiger Men’s Watch is a perfect blend of luxury and sophistication. Designed with a sleek analog display and high-quality quartz movement, this timepiece offers precision and style for watch enthusiasts seeking premium craftsmanship at an affordable price. Crafted as a 7AA first copy, this watch mirrors the design, durability, and elegance of the original Rolex Eye Tiger, making it a perfect choice for both formal occasions and everyday wear.",
+    "specs": "Premium 7AA First Copy – High-quality replica of the Rolex Eye Tiger, Quartz Movement – Ensures accurate timekeeping, Analog Display – Classic and stylish design, Durable & Stylish – Perfect for everyday wear, Affordable Luxury – Get a premium look without the high price",
+    "features": ["Brand: Rolex (7AA First Copy)", "Model: Eye Tiger", "Movement Type: Quartz", "Display Type: Analog", "Strap Material: Premium Stainless Steel/Leather (as per model)", "Case Material: High-Quality Stainless Steel", "Glass: Scratch-Resistant Mineral Crystal", "Water Resistance: Splash-Proof", "Package Includes: 1 Watch","Ideal For: Office wear, casual outings, special occasions"],
+    "images": {
+      "front": "watch20_front.png",
+      "side": "watch20_back.png",
+      "back": "watch20_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+ {"name": "Lokesh P.", "rating": 5, "comment": "Great quality and finish."},
+  {"name": "Madhuri K.", "rating": 4, "comment": "Satisfied with the purchase."}
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Rolex Explorer II First Copy Watch | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch21_front.png",
+    "description": "Timeless Luxury with Rolex Explorer II First Copy. The Rolex Explorer II Men’s Watch is a masterpiece of precision and style, designed for those who appreciate premium craftsmanship at an affordable price. With its automatic movement, sapphire glass, and stainless steel build, this timepiece delivers durability, elegance, and superior performance. Crafted as a 7AA first copy, this watch mirrors the original Rolex Explorer II, making it an excellent choice for formal occasions and everyday wear.",
+    "specs": "Premium 7AA First Copy – High-quality replica of the Rolex Explorer II. Automatic Movement – Self-winding mechanical chronograph. Sapphire Glass – Scratch-resistant and highly durable. Oystersteel Body & Belt – Corrosion-resistant stainless steel. Date Function with Magnifying Lens – Enhanced visibility. Water Resistant – Screw-down Twinlock waterproof system. Double Buckle Lock – Heavy original Rolex design. Bezel with 24-Hour Markings – Functional and stylish",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: Explorer II","Movement Type: Automatic (Japanese Calibre 3187)","Display Type: Analog","Dial Size: 42mm", "Strap Material: Stainless Steel", "Case Material: Oystersteel Stainless Steel", "Glass: Sapphire Crystal", "Water Resistance: Yes (Twinlock waterproof system)", "Package Includes: 1 Watch", "Ideal For: Office wear, casual outings, special occasions"],
+    "images": {
+      "front": "watch21_front.png",
+      "side": "watch21_back.png",
+      "back": "watch21_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+   {"name": "Sahil R.", "rating": 5, "comment": "Friends couldn't tell the difference."},
+  {"name": "Tanya B.", "rating": 5, "comment": "Premium look and feel."}
+    ]
+  },
+  {
+    "id": 22,
+    "name": " Rolex Submariner Automatic | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch22_front.png",
+    "description": "Timeless Class with Rolex Submariner Automatic First Copy. The Rolex Submariner Automatic Men’s Watch is designed for those who appreciate motorsport heritage, luxury, and performance. With a luxurious blue dial, jubilee stainless steel strap, and smooth Japanese automatic movement, this 7AA premium replica offers the perfect fusion of style and durability. Built for everyday sophistication and inspired by professional racing drivers, this timepiece reflects the elite legacy of Rolex in motorsport, all while being affordable and strikingly authentic.",
+    "specs": "7AA Premium First Copy – Submariner Automatic Series replica. Automatic Japanese Movement – Smooth and accurate operation. 41mm Dial – Bold and luxurious blue design. Jubilee Belt – Stainless steel luxury adjustable bracelet. Water Resistant – Built to last. Heavy Original Rolex Lock – Ensures secure fit. Date Counter + 12-Hour Analog – Stylish functionality",
+    "features": ["Brand: Rolex (7AA First Copy)","Series: Submariner Automatic","Dial Size: 41mm","Movement Type: Japanese Automatic","Display Type: Analog (12-Hour)","Date Counter: Yes","Strap Material: Stainless Steel Jubilee Belt","Water Resistance: Yes","Box: Rolex Brand Name Box","Package Includes: 1 Watch","Ideal For: Racing enthusiasts, luxury lovers, formal occasions"],
+    "images": {
+      "front": "watch22_front.png",
+      "side": "watch22_back.png",
+      "back": "watch22_side.png",
+      "wrist": "watch22_w.png"
+  },
+    "reviews": [
+{"name": "Gaurav S.", "rating": 4, "comment": "Good box, nice presentation."},
+  {"name": "Divya M.", "rating": 5, "comment": "Looks amazing in photos too."}
+    ]
+  },
+  {
+    "id": 23,
+    "name": " Rolex  Label Noir Milgauss – Special Edition | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch23_front.png",
+    "description": "Bold Precision with Rolex Label Noir Milgauss First Copy. The Rolex Label Noir Milgauss Special Edition is a showstopper in design and mechanics. Crafted for men who demand premium style and advanced engineering, this 7AA first copy blends matte black sophistication with a powerful automatic self-winding tourbillon. With a 41mm stainless-steel case, sapphire glass, and grey dial, it’s a luxury statement without the original’s price tag. Whether you’re dressing up or down, this exclusive Label Noir edition is the ultimate blend of prestige and affordability — delivered in a Rolex branded box for the full experience.",
+    "specs": "Premium 7AA First Copy – Luxury styling, elite performance. Self-Winding Automatic Machinery – Smooth and reliable motion. Tourbillon at 6′ – Enhanced accuracy and aesthetics. Sapphire Glass with Grey Dial – Durable and striking. Matte Black Stainless-Steel Case – Bold and modern look. Double Lock Chain Strap – Secure fit and sleek design",
+    "features": ["Brand: Rolex (7AA First Copy)", "Model: Label Noir Milgauss – Special Edition","Movement Type: Automatic (Back Open, Self-Winding)", "Display Type: Analog with Tourbillon","Case Size: 41mm", "Glass: Sapphire", "Strap Material: Matte Black Stainless Steel with Double Lock", "Bezel: Fixed", "Box: Rolex Brand Name Box Included", "Ideal For: Luxury wear, collectors, premium gifting", "Package Includes: 1 Watch with Branded Box"],
+    "images": {
+      "front": "watch23_front.png",
+      "side": "watch23_back.png",
+      "back": "watch23_side.png",
+      "wrist": ""
+  },
+    "reviews": [
+     {"name": "Naveen T.", "rating": 5, "comment": "Very realistic and well-built."},
+  {"name": "Rupal A.", "rating": 4, "comment": "Nice product overall."}
+    ]
+  },
+  {
+    "id": 24,
+    "name": " Rolex GMT MASTAR-2 | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch24_front.png",
+    "description": "Luxury Redefined: Rolex GMT Master-2 First Copy. The Rolex GMT Master Edition (Model: GMT MASTAR-2) is a premium timepiece crafted for those who demand elegance, precision, and standout style. Designed for men who admire luxury watches, this 7AA first copy Rolex combines cutting-edge functionality with a sleek, captivating look. With a fully automatic self-winding movement, rotating bezel, and a working date on a half-pin screw lock, this watch is engineered for daily wear with timeless sophistication. The 43mm dial, black face, and trendy 5-link stainless steel bracelet with embossed branding offer a perfect fit and luxurious feel.",
+    "specs": "7AA Premium First Copy – Stunning replica of Rolex GMT Master. Automatic Self-Wind Movement – Smooth and reliable operation. Rotating Bezel + Date Display – Practical & stylish functionality. 5-Link Stainless Steel Chain – Branded, durable, and elegant. Perfect Fit (43mm) – Comfortable for daily & formal wear",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: GMT MASTAR-2","Movement Type: Automatic Self-Wind","Display Type: Analog","Dial Size: 43mm","Features: Rotating bezel, working date, half-pin screw lock crown","Bracelet: 5-Link Stainless Steel with embossed branding","Package Includes: 1 Watch + Free Rolex Brand Box","Ideal For: Business, parties, or everyday style"],
+    "images": {
+      "front": "watch24_front.png",
+      "side": "watch24_back.png",
+      "back": "watch24_side.png",
+      "wrist": "watch24_w.png"
+  },
+    "reviews": [
+ {"name": "Kartik J.", "rating": 5, "comment": "Quality exceeded expectations."},
+  {"name": "Shalini P.", "rating": 5, "comment": "Loved the premium finishing."}
+    ]
+  },
+  {
+    "id": 25,
+    "name": " Rolex  | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch25_front.png",
+    "description": "Looking for the ideal gift for that special man in your life? A classic men’s watch is the perfect blend of style, functionality, and sophistication. Whether it’s for a birthday, anniversary, or just to show appreciation, this watch is a gift that he’ll cherish forever.",
+    "specs": "Package Contains: It has 1 Piece of Watch. Display Type: Analog. Occasions: Casual",
+    "features": ["Men’s Watch","Brand : Tissot","Model: 1853","Movement Type: Quartz","Display Type: Analog","Package Contains: 1 Piece of Watch","Pan India Delivery"],
+    "images": {
+      "front": "watch25_front.png",
+      "side": "watch25_back.png",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+{"name": "Abhishek R.", "rating": 4, "comment": "Looks original enough."},
+  {"name": "Pallavi S.", "rating": 5, "comment": "Perfect for gifting purposes."}
+    ]
+  },
+  {
+    "id": 26,
+    "name": " Rolex  Rajwadi Hand Engraved | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch26_front.png",
+    "description": "Bold Sophistication with Hand Engraved Rolex First Copy. Introducing the Hand Engraved Rolex Rajwadi Model Men’s Watch, a perfect blend of gothic elegance and premium craftsmanship. Designed with a striking black dial, intricate engravings, and a bold silver bracelet, this 7A quality replica reflects both masculinity and luxury at an affordable price.From the round case to the heavy butterfly lock, every detail is crafted for precision and style. Whether for a traditional look or a standout fashion statement, this watch brings gothic sophistication to life.",
+    "specs": "7A First Copy Quality – High-end replica of Hand Engraved Rolex. Quartz Movement – Accurate and reliable timekeeping. Gothic Design – Dark aesthetic with golden two-tone appeal. Heavy Butterfly Lock – For secure and comfortable wear. Anti-Reflective Sapphire Glass – Clear view with premium finish. Affordable Luxury – Perfect for bold and elegant styling",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Rajwadi Hand Engraved","Movement Type: Quartz","Display Type: Analog (12 Hr )","Dial Color: Cream","Strap Type: Bracelet Golden","Case Diameter: 38mm","Case Thickness: 12mm","Glass: Anti-Reflective Sapphire","Special Feature: Date Function","Lock Type: Heavy Butterfly Lock","Package Includes: 1 Watch","Ideal For: Traditional wear, festive looks, bold everyday style"],
+    "images": {
+      "front": "watch26_front.png",
+      "side": "watch26_back.png",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+ {"name": "Varun K.", "rating": 5, "comment": "Amazing detailing and design."},
+  {"name": "Nandita M.", "rating": 4, "comment": "Good quality and sturdy."}
+    ]
+  },
+  {
+    "id": 27,
+    "name": " Rolex Gratitude | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch27_front.png",
+    "description": "The Rolex Gratitude Unisex Watch is a perfect blend of luxury and elegance, designed for Unisex. Featuring a multicolor dial, premium stainless steel bracelet, and high-quality quartz movement, this timepiece is crafted for those who appreciate sophistication and durability at an affordable price. Made as a 7A first copy, it mirrors the design, durability, and craftsmanship of the original Rolex Gratitude model, making it ideal for everyday wear and special occasions.",
+    "specs": "Premium 7A First Copy – High-quality replica of the Rolex Gratitude. Quartz Movement – Ensures accurate timekeeping. Multicolor Dial – Unique and stylish design. Stainless Steel Bracelet – Available in Silver, Golden, and Rose. Sapphire Glass – Scratch-resistant for long-lasting clarity. Affordable Luxury – Get a premium look without the high price",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Gratitude","Quality: 7A","Gender: Unisex","Movement Type: Quartz","Display Type: Analog","Dial Color: Multicolor","Bracelet Material: Highest Quality Stainless Steel (Silver/Golden/Rose)","Case & Back: Highest Quality Copper Electroplated","Glass: Sapphire Scratch-Resistant","Case Diameter: 36mm","Case Thickness: 10mm","Package Includes: 1 Watch","Ideal For: Office wear, casual outings, special occasions"],
+    "images": {
+      "front": "watch27_front.png",
+      "side": "watch27_back.png",
+      "back": "watch27_side.png",
+      "wrist": "watch27_w.png"
+  },
+    "reviews": [
+  {"name": "Rakesh D.", "rating": 5, "comment": "Very convincing and premium."},
+  {"name": "Komal J.", "rating": 5, "comment": "Totally worth buying."}
+    ]
+  },
+  {
+    "id": 28,
+    "name": " Rolex Datejust Pepsi Bezel | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch28_front.png",
+    "description": "Golden Elegance with Rolex Datejust Pepsi Bezel First Copy. Step into timeless style with the Rolex Datejust Pepsi Bezel First Copy Watch – a bold, dual-tone masterpiece now available in a golden dial edition. With its blue & red “Pepsi” bezel, stainless steel jubilee bracelet, and 7AA premium quality, this watch is a luxurious blend of sophistication and statement. Crafted for those who appreciate refined details, this first-copy Rolex features a Rolex crown case, luminous hands, high-tech movement, and date display with a Cyclops lens, delivering both precision and prestige.",
+    "specs": "7AA First Copy – Premium replica of the Rolex Datejust Pepsi Edition. Pepsi Bezel – Iconic blue and red rotating bezel. Dual-Tone Design – Silver and gold stainless steel finish. Jubilee Bracelet – Stylish and secure fit. Date Display with Cyclops Lens – Enhanced readability. High-Tech Movement – Precise timekeeping with a 1-year warranty. Luminous Hands & Markers – Easy visibility in low light",
+    "features": ["Brand: Rolex (7AA First Copy)", "Model: Datejust Pepsi Bezel","Display: Analog with Date","Bezel: Blue & Red “Pepsi”","Strap Material: Stainless Steel (Dual-Tone)","Dial: Golden","Glass: Mineral Crystal","Movement: Quartz (High-Tech)","Case: Classic Oyster with Rolex Crown","Clasp: Folding with SafetyLock","Ideal For: Party wear, luxury outings, everyday elegance","Package Includes: 1 Watch"],
+    "images": {
+      "front": "watch28_front.png",
+      "side": "watch28_back.png",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+        {"name": "Sameer P.", "rating": 4, "comment": "Nice finish and good feel."},
+      {"name": "Ishita N.", "rating": 4, "comment": "Love the blue sunburst dial. Looks different in various lighting."}
+    ]
+  },
+  {
+    "id": 29,
+    "name": " Rolex GMT Master 2 Pepsi Bezel 2025 Edition | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch29_front.png",
+    "description": "Rolex GMT Master 2 First Copy Watch – Premium Replica Pepsi Bezel Edition. Introducing the Rolex GMT Master 2 2019 Pepsi Bezel Edition First Copy Watch – an upgraded version of the iconic Rolex with a 42mm dial, a premium stainless steel 3-link bracelet, and quartz movement for accurate timekeeping. Whether for a formal occasion or daily wear, this striking timepiece fits any occasion with style and sophistication",
+    "specs": "7AA Premium First Copy – High-quality replica of the Rolex GMT Master 2. 24-Hour Time Function – Perfect for tracking multiple time zones. Stainless Steel 3-Link Bracelet – Durable and sleek design. Rotating Bezel – Classic feature for precision timing. Quartz Movement – Reliable timekeeping and accuracy. Date Working Function – Practical and functional. Rolex Texture Dial – Authentic and stylish appearance. Original Steel Lock – Secure and robust clasp",
+    "features": ["Brand: Rolex (7AA First Copy)","Model: GMT Master 2 Pepsi Bezel Edition","Dial Size: 42mm (Original Size)","Movement Type: Quartz","Display Type: 24-Hour Time","Strap Material: Stainless Steel 3-Link Bracelet","Bezel: Rotating Pepsi Bezel","Case: Stainless Steel","Glass: Scratch-Resistant","Package Includes: 1 Watch with Free Normal Box","Ideal For: Formal occasions, luxury events, daily wear"],
+    "images": {
+      "front": "watch29_front.png",
+      "side": "watch29_back.png",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+      {"name": "Rohan M.", "rating": 5, "comment": "As a frequent flyer, this watch is a game-changer!"},
+      {"name": "Ishita N.", "rating": 4, "comment": "Love the blue sunburst dial. Looks different in various lighting."}
+    ]
+  },
+  {
+    "id": 30,
+    "name": " Rolex  Black Venom Rainbow | Premium Replica",
+    "original_price":4500,
+    "offer_price": 3499,
+    "image": "watch30_front.png",
+    "description": "Bold Luxury with Rolex Black Venom Rainbow First Copy. The Rolex Black Venom Rainbow Men’s Watch stands out with its bold black design, vibrant rainbow accents, and premium finish. This watch is crafted for men who want to make a statement with their style while enjoying the luxury feel of a 7A first copy Rolex. With a quartz movement, anti-reflective sapphire glass, and a premium Rolex fold-over clasp, this watch combines fashion, function, and finesse. Whether you wear it at events or casually, it’s a true symbol of elegance and uniqueness.",
+    "specs": "7A First Copy – Premium replica of Rolex Rainbow Black Venom. Quartz Movement – Reliable and accurate timekeeping. Bold Design – Striking black dial with rainbow details. Durable Build – Anti-reflective sapphire glass, 41mm case. Comfortable Fit – Black band with fold-over clasp. Free Rolex Box – Comes with a branded printed box",
+    "features": ["Brand: Rolex (7A First Copy)","Model: Black Venom Rainbow","Movement Type: Quartz","Display Type: Analog","Case Diameter: 41mm","Case Thickness: 10mm","Glass: Anti-reflective Sapphire","Band: Black with Rolex Fold Over Clasp","Package Includes: 1 Watch + Free Rolex Printed Box","Ideal For: Stylish outings, gifting, casual wear"],
+    "images": {
+      "front": "watch30_front.png",
+      "side": "watch30_back.png",
+      "back": "",
+      "wrist": ""
+  },
+    "reviews": [
+      {"name": "Rohan M.", "rating": 5, "comment": "As a frequent flyer, this watch is a game-changer!"},
+      {"name": "Ishita N.", "rating": 4, "comment": "Love the blue sunburst dial. Looks different in various lighting."}
+    ]
+  }
+]

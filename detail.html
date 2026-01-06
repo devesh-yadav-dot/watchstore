@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Details | ChronoElite</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <i class="fas fa-crown"></i>
+                <span>ChronoElite</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#collections">Collections</a></li>
+                <li>
+                    <a href="cart.html" class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <div id="watch-details">
+        <div class="loading">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Loading watch details...</p>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-bottom">
+            <p>&copy; 2024 ChronoElite. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+async function loadWatchDetails() {
+    const params = new URLSearchParams(window.location.search);
+    const watchId = parseInt(params.get("id")) || 1;
+
+    try {
+        const res = await fetch("watch-list.json");
+        const watches = await res.json();
+        const watch = watches.find(w => w.id === watchId) || watches[0];
+
+        document.title = `${watch.name} | ChronoElite`;
+
+        /* -------- IMAGE HANDLING (SAFE) -------- */
+        const images = [];
+        if (watch.images?.front) images.push(watch.images.front);
+        if (watch.images?.side) images.push(watch.images.side);
+        if (watch.images?.back) images.push(watch.images.back);
+        if (watch.images?.wrist) images.push(watch.images.wrist);
+        if (images.length === 0 && watch.image) images.push(watch.image);
+
+        /* -------- CART STATE -------- */
+        const cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const cartItem = cart.find(i => i.watchId === watch.id);
+        const inCart = !!cartItem;
+
+        const discount = Math.round(
+            ((watch.original_price - watch.offer_price) / watch.original_price) * 100
+        );
+
+        document.getElementById("watch-details").innerHTML = `
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> /
+                <a href="index.html#collections">Collection</a> /
+                <span>${watch.name}</span>
+            </div>
+
+            <div class="watch-detail-container">
+
+                <!-- IMAGE GALLERY -->
+                <div class="watch-image-gallery">
+                    <div class="main-image">
+                        <img id="main-img"
+                             src="static/images/${images[0]}"
+                             alt="${watch.name}">
+                    </div>
+
+                    <div class="image-thumbnails">
+                        ${images.map(img => `
+                            <img src="static/images/${img}"
+                                 onclick="changeImage(this.src)">
+                        `).join("")}
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="watch-info-detail">
+                    <div class="watch-header">
+                        <h1>${watch.name}</h1>
+                        <div class="rating-badge">
+                            ${'<i class="fas fa-star"></i>'.repeat(5)}
+                            <span>4.8 (${watch.reviews.length + 50} reviews)</span>
+                        </div>
+                    </div>
+
+                    <div class="price-section">
+                        <span class="original-price">₹${watch.original_price.toLocaleString()}</span>
+                        <span class="offer-price">₹${watch.offer_price.toLocaleString()}</span>
+                        <span class="discount-badge">-${discount}% OFF</span>
+                        <p class="tax-info">Inclusive of all taxes</p>
+                    </div>
+
+                    <div class="description-section">
+                        <h3>Description</h3>
+                        <p>${watch.description}</p>
+                    </div>
+
+                    <div class="specs-section">
+                        <h3>Specifications</h3>
+                        <div class="specs-grid">
+                            ${watch.features.map(f => `
+                                <div class="spec-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>${f}</span>
+                                </div>
+                            `).join("")}
+                        </div>
+                        <p><strong>Details:</strong> ${watch.specs}</p>
+                    </div>
+
+                    <div class="delivery-info">
+                        <h3><i class="fas fa-shipping-fast"></i> Delivery & Warranty</h3>
+                        <div class="delivery-grid">
+                            <div class="delivery-item">
+                                <i class="fas fa-truck"></i>
+                                <div>
+                                    <strong>Free Shipping</strong>
+                                    <p>3–5 business days</p>
+                                </div>
+                            </div>
+                            <div class="delivery-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <strong>2-Year Warranty</strong>
+                                    <p>Manufacturer warranty</p>
+                                </div>
+                            </div>
+                            <div class="delivery-item">
+                                <i class="fas fa-undo"></i>
+                                <div>
+                                    <strong>Easy Returns</strong>
+                                    <p>14-day return policy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn-primary btn-large"
+                                onclick="addToCart(${watch.id})">
+                            ${inCart ? "In Cart" : "Add to Cart"}
+                        </button>
+
+                        <a href="checkout.html?id=${watch.id}"
+                           class="btn-secondary btn-large">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REVIEWS -->
+            <div class="reviews-section">
+                <h2>Customer Reviews</h2>
+                <div class="reviews-grid">
+                    ${watch.reviews.map(r => `
+                        <div class="review-card">
+                            <div class="review-header">
+                                <strong>${r.name}</strong>
+                                <div class="review-rating">
+                                    ${'<i class="fas fa-star"></i>'.repeat(r.rating)}
+                                    ${'<i class="far fa-star"></i>'.repeat(5 - r.rating)}
+                                </div>
+                            </div>
+                            <p>${r.comment}</p>
+                        </div>
+                    `).join("")}
+                </div>
+            </div>
+        `;
+
+        updateCartCount();
+
+    } catch (err) {
+        console.error(err);
+    }
+}
+
+function changeImage(src) {
+    document.getElementById("main-img").src = src;
+}
+
+function addToCart(id) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const item = cart.find(i => i.watchId === id);
+
+    if (item) item.quantity++;
+    else cart.push({ watchId: id, quantity: 1 });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+}
+
+function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    document.getElementById("cart-count").textContent =
+        cart.reduce((s, i) => s + i.quantity, 0);
+}
+
+document.addEventListener("DOMContentLoaded", loadWatchDetails);
+</script>
+
+</body>
+</html>

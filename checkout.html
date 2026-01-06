@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ChronoElite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>ChronoElite</span>
+                </a>
+                <div class="checkout-steps">
+                    <div class="step active"><span>1</span> Cart</div>
+                    <div class="step active"><span>2</span> Details</div>
+                    <div class="step active"><span>3</span> Payment</div>
+                    <div class="step"><span>4</span> Confirm</div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <h1><i class="fas fa-lock"></i> Secure Checkout</h1>
+                <p>Complete your purchase in just a few steps</p>
+            </div>
+            
+            <div class="checkout-grid">
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    <div id="order-items">
+                        <!-- Items will be loaded here -->
+                    </div>
+                    <div class="order-totals">
+                        <div class="total-row">
+                            <span>Subtotal</span>
+                            <span id="subtotal">₹0</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Shipping</span>
+                            <span id="shipping">FREE</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total Amount</span>
+                            <span id="total">₹0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>SSL Secure Payment</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-lock"></i>
+                            <span>Privacy Protected</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-undo"></i>
+                            <span>14-Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Checkout Form -->
+                <div class="checkout-form">
+                    <form id="checkoutForm" onsubmit="placeOrder(event)">
+                        <div class="form-section">
+                            <h3><i class="fas fa-user"></i> Personal Information</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile number">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-map-marker-alt"></i> Shipping Address</h3>
+                            <div class="form-group">
+                                <label for="address">Complete Address *</label>
+                                <textarea id="address" name="address" rows="3" required placeholder="House no., Street, Area, City"></textarea>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" required placeholder="Your city">
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <input type="text" id="state" name="state" required placeholder="Your state">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pincode">Pincode *</label>
+                                    <input type="text" id="pincode" name="pincode" required placeholder="6-digit pincode">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Referral Code Section -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-gift"></i> Referral Code (Optional)</h3>
+                            <div class="form-group">
+                                <label for="referralCode">Have a referral code?</label>
+                                <div class="referral-input-group">
+                                    <input type="text" id="referralCode" name="referralCode" 
+                                           placeholder="Enter code (optional)">
+                                    <button type="button" class="btn-secondary" onclick="applyReferralCode()">
+                                        <i class="fas fa-check"></i> Apply
+                                    </button>
+                                </div>
+                                <small class="form-text">Get 10% discount on your order!</small>
+                                <div id="referral-message" class="referral-message"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                            <div class="payment-methods">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="razorpay" checked>
+                                    <div class="payment-content">
+                                        <i class="fas fa-wallet"></i>
+                                        <div>
+                                            <strong>Online Payment</strong>
+                                            <p>Credit/Debit Card, UPI, NetBanking</p>
+                                        </div>
+                                    </div>
+                                </label>
+                                
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="cod">
+                                    <div class="payment-content">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        <div>
+                                            <strong>Cash on Delivery</strong>
+                                            <p>Pay when you receive the order</p>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="cod-note" id="codNote" style="display: none;">
+                                <i class="fas fa-info-circle"></i>
+                                <p>Cash on Delivery available. An additional ₹50 handling charge applies.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="terms-section">
+                            <label class="checkbox">
+                                <input type="checkbox" required>
+                                <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                            </label>
+                        </div>
+                        
+                        <input type="hidden" id="watchId" name="watch_id">
+                        
+                        <button type="submit" class="btn-primary btn-large btn-block">
+                            <i class="fas fa-lock"></i> Complete Purchase
+                        </button>
+                        
+                        <p class="secure-note">
+                            <i class="fas fa-lock"></i> Your payment information is secure and encrypted
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChronoElite. All rights reserved. | <a href="index.html">Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Razorpay SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    
+    <!-- Your JavaScript -->
+    <script>
+        let currentWatch = null;
+        let cartItems = [];
+        let orderData = {};
+        let appliedReferralCode = null;
+        let referralDiscount = 0;
+        
+        // Function 1: loadOrderSummary()
+        async function loadOrderSummary() {
+            const params = new URLSearchParams(window.location.search);
+            const watchId = parseInt(params.get('id'));
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            
+            // Check if coming from cart or direct purchase
+            if (cart.length > 0) {
+                // Load all items from cart
+                try {
+                    const response = await fetch('watch-list.json');
+                    const watches = await response.json();
+                    
+                    cartItems = cart.map(cartItem => {
+                        const watch = watches.find(w => w.id === cartItem.watchId);
+                        return { ...cartItem, watch };
+                    }).filter(item => item.watch);
+                    
+                    displayOrderItems(cartItems);
+                } catch (error) {
+                    console.error('Error loading order summary:', error);
+                }
+            } else if (watchId) {
+                // Direct purchase from detail page
+                try {
+                    const response = await fetch('watch-list.json');
+                    const watches = await response.json();
+                    currentWatch = watches.find(w => w.id === watchId) || watches[0];
+                    
+                    if (currentWatch) {
+                        cartItems = [{ watchId: currentWatch.id, quantity: 1, watch: currentWatch }];
+                        document.getElementById('watchId').value = currentWatch.id;
+                        displayOrderItems(cartItems);
+                    }
+                } catch (error) {
+                    console.error('Error loading watch:', error);
+                }
+            }
+        }
+
+        // Function 2: displayOrderItems()
+        function displayOrderItems(items) {
+            const container = document.getElementById('order-items');
+            let subtotal = 0;
+            
+            container.innerHTML = items.map(item => {
+                const itemTotal = item.watch.offer_price * item.quantity;
+                subtotal += itemTotal;
+                
+                return `
+                    <div class="order-item" data-watch-id="${item.watchId}">
+                        <img src="static/images/${item.watch.image}" alt="${item.watch.name}" 
+                             onerror="this.src='https://via.placeholder.com/80x80?text=Watch'">
+                        <div class="item-details">
+                            <h4>${item.watch.name}</h4>
+                            <p>Quantity: ${item.quantity}</p>
+                        </div>
+                        <div class="item-price">₹${itemTotal.toLocaleString()}</div>
+                        <button class="remove-item" onclick="removeItemFromOrder(${item.watchId})">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                `;
+            }).join('');
+            
+            updateOrderTotals(subtotal);
+        }
+        
+        // Function to remove item from order
+        function removeItemFromOrder(watchId) {
+            if (cartItems.length <= 1) {
+                alert('At least one item is required in the order. Add more items before removing.');
+                return;
+            }
+            
+            // Remove item from cartItems array
+            const itemIndex = cartItems.findIndex(item => item.watchId === watchId);
+            if (itemIndex !== -1) {
+                cartItems.splice(itemIndex, 1);
+                
+                // Update localStorage
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const updatedCart = cart.filter(item => item.watchId !== watchId);
+                localStorage.setItem('cart', JSON.stringify(updatedCart));
+                
+                // Update display
+                displayOrderItems(cartItems);
+                
+                // If this was a direct purchase (single item), clear the hidden input
+                if (cartItems.length === 0) {
+                    document.getElementById('watchId').value = '';
+                }
+            }
+        }
+        
+        function updateOrderTotals(subtotal) {
+            const paymentMethod = document.querySelector('input[name="payment"]:checked')?.value || 'razorpay';
+            const codCharge = paymentMethod === 'cod' ? 50 : 0;
+            const shipping = subtotal > 10000 ? 0 : 150;
+            const discount = referralDiscount || 0;
+            const total = subtotal + shipping - discount + codCharge;
+            
+            document.getElementById('subtotal').textContent = `₹${subtotal.toLocaleString()}`;
+            document.getElementById('shipping').textContent = shipping === 0 ? 'FREE' : `₹${shipping}`;
+            document.getElementById('total').textContent = `₹${total.toLocaleString()}`;
+            
+            // Update discount row if referral code is applied
+            updateDiscountRow();
+        }
+
+        // Function 3: DOMContentLoaded event
+        document.addEventListener('DOMContentLoaded', () => {
+            loadOrderSummary();
+            
+            const paymentOptions = document.querySelectorAll('input[name="payment"]');
+            const codNote = document.getElementById('codNote');
+            
+            paymentOptions.forEach(option => {
+                option.addEventListener('change', () => {
+                    if (option.value === 'cod') {
+                        codNote.style.display = 'block';
+                    } else {
+                        codNote.style.display = 'none';
+                    }
+                    // Recalculate totals when payment method changes
+                    const subtotal = cartItems.reduce((sum, item) => sum + (item.watch.offer_price * item.quantity), 0);
+                    updateOrderTotals(subtotal);
+                });
+            });
+        });
+        
+        // Referral Code Functions
+        async function validateReferralCode(code) {
+            if (!code || code.trim() === '') {
+                document.getElementById('referral-message').className = 'referral-message';
+                return false;
+            }
+            
+            try {
+                const response = await fetch('referral-codes.json');
+                const referralCodes = await response.json();
+                
+                const validCode = referralCodes.find(rc => 
+                    rc.code.toUpperCase() === code.toUpperCase().trim() && 
+                    rc.is_active === true
+                );
+                
+                const messageEl = document.getElementById('referral-message');
+                
+                if (validCode) {
+                    messageEl.innerHTML = `
+                        <i class="fas fa-check-circle"></i>
+                        <span>Valid code! You'll get ${validCode.discount_percent}% discount</span>
+                        ${validCode.affiliate_name !== 'Store' ? 
+                            `<br><small>Referred by: ${validCode.affiliate_name}</small>` : ''}
+                    `;
+                    messageEl.className = 'referral-message success';
+                    return true;
+                } else {
+                    messageEl.innerHTML = `
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Invalid or expired referral code</span>
+                    `;
+                    messageEl.className = 'referral-message error';
+                    return false;
+                }
+            } catch (error) {
+                console.error('Error validating referral code:', error);
+                return false;
+            }
+        }
+
+        async function applyReferralCode() {
+            const codeInput = document.getElementById('referralCode');
+            const code = codeInput.value.trim();
+            
+            if (!code) {
+                alert('Please enter a referral code');
+                return;
+            }
+            
+            const isValid = await validateReferralCode(code);
+            
+            if (isValid) {
+                appliedReferralCode = code.toUpperCase();
+                
+                // Disable the input and button
+                codeInput.disabled = true;
+                codeInput.parentElement.querySelector('button').disabled = true;
+                codeInput.parentElement.querySelector('button').innerHTML = '<i class="fas fa-check"></i> Applied';
+                
+                // Calculate discount
+                const subtotal = cartItems.reduce((sum, item) => sum + (item.watch.offer_price * item.quantity), 0);
+                referralDiscount = Math.round(subtotal * 0.10);
+                
+                // Update order summary
+                updateOrderTotals(subtotal);
+            }
+        }
+        
+        function updateDiscountRow() {
+            const orderTotals = document.querySelector('.order-totals');
+            
+            // Remove existing discount row if any
+            const existingDiscount = document.getElementById('discount-row');
+            if (existingDiscount) existingDiscount.remove();
+            
+            if (appliedReferralCode && referralDiscount > 0) {
+                // Add new discount row
+                const discountRow = document.createElement('div');
+                discountRow.id = 'discount-row';
+                discountRow.className = 'total-row discount-row';
+                discountRow.innerHTML = `
+                    <span>
+                        <i class="fas fa-tag"></i>
+                        Referral Discount (${appliedReferralCode})
+                    </span>
+                    <span>-₹${referralDiscount.toLocaleString()}</span>
+                `;
+                
+                // Insert before grand total
+                const grandTotal = document.querySelector('.grand-total');
+                orderTotals.insertBefore(discountRow, grandTotal);
+            }
+        }
+        
+        // Function 4: placeOrder()
+        async function placeOrder(event) {
+            event.preventDefault();
+            
+            // Check if there are items in the order
+            if (cartItems.length === 0) {
+                alert('Your order is empty. Please add items before proceeding.');
+                return;
+            }
+            
+            const formData = new FormData(event.target);
+            const paymentMethod = formData.get('payment');
+            const referralCode = appliedReferralCode || formData.get('referralCode')?.toUpperCase().trim() || null;
+            
+            // Validate referral code if provided
+            if (referralCode) {
+                const isValid = await validateReferralCode(referralCode);
+                if (!isValid) {
+                    alert('Invalid referral code. Please remove it or enter a valid one.');
+                    return;
+                }
+            }
+            
+            // Calculate totals (GST removed)
+            const subtotal = cartItems.reduce((sum, item) => sum + (item.watch.offer_price * item.quantity), 0);
+            const discount = referralCode ? Math.round(subtotal * 0.10) : 0;
+            const shipping = subtotal > 10000 ? 0 : 150;
+            const codCharge = paymentMethod === 'cod' ? 50 : 0;
+            const total = subtotal + shipping - discount + codCharge;
+            
+            // Save order data
+            orderData = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                address: formData.get('address'),
+                city: formData.get('city'),
+                state: formData.get('state'),
+                pincode: formData.get('pincode'),
+                referral_code: referralCode,
+                referral_discount: discount,
+                items: cartItems.map(item => ({
+                    watch_id: item.watchId,
+                    watch_name: item.watch.name,
+                    quantity: item.quantity,
+                    price: item.watch.offer_price
+                })),
+                subtotal: subtotal,
+                shipping: shipping,
+                discount: discount,
+                cod_charge: codCharge,
+                total_amount: total,
+                payment_mode: paymentMethod,
+                timestamp: new Date().toISOString(),
+                order_id: 'ORD' + Date.now()
+            };
+            
+            if (paymentMethod === 'razorpay') {
+                await initiateRazorpayPayment(total, orderData);
+            } else {
+                completeOrder(orderData, false);
+            }
+        }
+        
+        // Function 5: initiateRazorpayPayment()
+        async function initiateRazorpayPayment(amount, orderData) {
+            try {
+                const options = {
+                    "key": "rzp_live_R7ypm5C0VemRSS",
+                    "amount": amount * 100,
+                    "currency": "INR",
+                    "name": "ChronoElite",
+                    "description": "Premium Watch Purchase",
+                    "image": "https://via.placeholder.com/100x100/1a237e/ffffff?text=CE",
+                    "handler": function (response) {
+                        // Payment successful
+                        orderData.payment_id = response.razorpay_payment_id;
+                        orderData.razorpay_order_id = response.razorpay_order_id;
+                        orderData.razorpay_signature = response.razorpay_signature;
+                        completeOrder(orderData, true);
+                    },
+                    "prefill": {
+                        "name": orderData.name,
+                        "email": orderData.email,
+                        "contact": orderData.phone
+                    },
+                    "notes": {
+                        "address": orderData.address,
+                        "order_id": orderData.order_id
+                    },
+                    "theme": {
+                        "color": "#1a237e"
+                    }
+                };
+                
+                const rzp = new Razorpay(options);
+                rzp.open();
+                
+                rzp.on('payment.failed', function (response) {
+                    alert(`Payment failed: ${response.error.description}`);
+                    console.error(response.error);
+                });
+                
+            } catch (error) {
+                console.error('Payment initialization error:', error);
+                alert('Could not initialize payment. Please try again or use Cash on Delivery.');
+            }
+        }
+
+        // Function 6: completeOrder()
+        async function completeOrder(orderData, isPaid) {
+            try {
+                const response = await fetch('/place-order', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(orderData)
+                });
+                
+                const result = await response.json();
+                
+                if (response.ok) {
+                    // Clear cart
+                    localStorage.removeItem('cart');
+                    
+                    // Show success message
+                    document.querySelector('.checkout-container').innerHTML = `
+                        <div class="order-success">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h1>Order Confirmed!</h1>
+                            <p class="order-id">Order ID: ${orderData.order_id}</p>
+                            <p>Payment Status: ${isPaid ? 'Paid' : 'Cash on Delivery'}</p>
+                            ${isPaid ? `<p>Payment ID: ${orderData.payment_id}</p>` : ''}
+                            ${orderData.referral_code ? `<p>Referral Code: ${orderData.referral_code} (₹${orderData.referral_discount} off)</p>` : ''}
+                            <div class="success-details">
+                                <p>Thank you for your purchase, <strong>${orderData.name}</strong>!</p>
+                                <p>We've sent a confirmation email to <strong>${orderData.email}</strong></p>
+                                <div class="delivery-estimate">
+                                    <i class="fas fa-shipping-fast"></i>
+                                    <span>Expected delivery: 3-5 business days</span>
+                                </div>
+                            </div>
+                            <div class="success-actions" id="success-actions">
+                                <a href="index.html" class="btn-primary">
+                                    <i class="fas fa-home"></i> Back to Home
+                                </a>
+                                <button onclick="downloadInvoice(${JSON.stringify(orderData).replace(/"/g, '&quot;')})" class="btn-secondary">
+                                    <i class="fas fa-download"></i> Download Invoice
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    throw new Error(result.error || 'Failed to place order');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error placing order. Please try again.');
+            }
+        }
+        
+        // Function 7: downloadInvoice() 
+        function downloadInvoice(orderData) {
+            const invoiceHTML = generateInvoiceHTML(orderData);
+            
+            // Create a blob and download link
+            const blob = new Blob([invoiceHTML], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `invoice-${orderData.order_id}.html`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+        
+        // Function 8: generateInvoiceHTML() - Updated to remove GST
+        function generateInvoiceHTML(order) {
+            return `
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <title>Invoice #${order.order_id}</title>
+                <style>
+                    body { font-family: 'Poppins', sans-serif; margin: 40px; background: #f8f9fa; }
+                    .invoice { max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+                    .header { text-align: center; margin-bottom: 40px; border-bottom: 2px solid #1a237e; padding-bottom: 20px; }
+                    .company-name { color: #1a237e; font-size: 2.5rem; font-weight: 700; margin-bottom: 10px; }
+                    .invoice-title { color: #666; font-size: 1.5rem; }
+                    .details { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 30px 0; }
+                    .detail-section { background: #f8f9fa; padding: 20px; border-radius: 10px; }
+                    .detail-section h3 { color: #1a237e; margin-bottom: 15px; }
+                    .items { width: 100%; border-collapse: collapse; margin: 30px 0; }
+                    .items th { background: #1a237e; color: white; padding: 15px; text-align: left; }
+                    .items td { padding: 15px; border-bottom: 1px solid #eee; }
+                    .total { text-align: right; margin-top: 30px; }
+                    .total-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+                    .grand-total { font-size: 1.5rem; font-weight: 700; color: #1a237e; border: none; }
+                    .footer { margin-top: 50px; text-align: center; color: #666; font-size: 0.9rem; }
+                </style>
+            </head>
+            <body>
+                <div class="invoice">
+                    <div class="header">
+                        <div class="company-name">ChronoElite</div>
+                        <div class="invoice-title">INVOICE</div>
+                        <div style="margin-top: 20px;">
+                            <div>Order ID: ${order.order_id}</div>
+                            <div>Date: ${new Date(order.timestamp).toLocaleDateString()}</div>
+                        </div>
+                    </div>
+                    
+                    <div class="details">
+                        <div class="detail-section">
+                            <h3>BILL TO</h3>
+                            <p><strong>${order.name}</strong></p>
+                            <p>${order.email}</p>
+                            <p>${order.phone}</p>
+                            <p>${order.address}</p>
+                            <p>${order.city}, ${order.state} - ${order.pincode}</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>PAYMENT DETAILS</h3>
+                            <p><strong>Payment Method:</strong> ${order.payment_mode.toUpperCase()}</p>
+                            ${order.payment_id ? `<p><strong>Payment ID:</strong> ${order.payment_id}</p>` : ''}
+                            ${order.referral_code ? `<p><strong>Referral Code:</strong> ${order.referral_code}</p>` : ''}
+                            <p><strong>Order Date:</strong> ${new Date(order.timestamp).toLocaleString()}</p>
+                        </div>
+                    </div>
+                    
+                    <table class="items">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Quantity</th>
+                                <th>Unit Price</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${order.items.map(item => `
+                                <tr>
+                                    <td>${item.watch_name}</td>
+                                    <td>${item.quantity}</td>
+                                    <td>₹${item.price.toLocaleString()}</td>
+                                    <td>₹${(item.price * item.quantity).toLocaleString()}</td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                    
+                    <div class="total">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span>₹${order.subtotal.toLocaleString()}</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Shipping:</span>
+                            <span>${order.shipping === 0 ? 'FREE' : `₹${order.shipping.toLocaleString()}`}</span>
+                        </div>
+                        ${order.referral_discount > 0 ? `
+                        <div class="total-row">
+                            <span>Referral Discount (${order.referral_code}):</span>
+                            <span>-₹${order.referral_discount.toLocaleString()}</span>
+                        </div>
+                        ` : ''}
+                        ${order.payment_mode === 'cod' ? `
+                        <div class="total-row">
+                            <span>COD Charges:</span>
+                            <span>₹${order.cod_charge || 50}</span>
+                        </div>
+                        ` : ''}
+                        <div class="total-row grand-total">
+                            <span>Total Amount:</span>
+                            <span>₹${order.total_amount.toLocaleString()}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="footer">
+                        <p>Thank you for shopping with ChronoElite!</p>
+                        <p>This is a computer-generated invoice. No signature required.</p>
+                        <p>For any queries, contact: support@chronoelite.com | +91 98765 43210</p>
+                    </div>
+                </div>
+            </body>
+            </html>
+            `;
+        }
+        
+        // Add CSS for referral elements and remove button
+        const style = document.createElement('style');
+        style.textContent = `
+            .referral-input-group {
+                display: flex;
+                gap: 10px;
+                margin-top: 5px;
+            }
+            
+            .referral-input-group input {
+                flex: 1;
+            }
+            
+            .referral-message {
+                margin-top: 10px;
+                padding: 10px;
+                border-radius: 6px;
+                display: none;
+            }
+            
+            .referral-message.success {
+                background: #d4edda;
+                color: #155724;
+                border: 1px solid #c3e6cb;
+                display: block;
+            }
+            
+            .referral-message.error {
+                background: #f8d7da;
+                color: #721c24;
+                border: 1px solid #f5c6cb;
+                display: block;
+            }
+            
+            .discount-row {
+                color: #28a745;
+                font-weight: 600;
+            }
+            
+            .discount-row i {
+                color: #28a745;
+            }
+            
+            .order-item {
+                display: flex;
+                align-items: center;
+                padding: 15px;
+                border-bottom: 1px solid #eee;
+                position: relative;
+            }
+            
+            .remove-item {
+                position: absolute;
+                right: 10px;
+                top: 10px;
+                background: #ff4444;
+                color: white;
+                border: none;
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 12px;
+                transition: background 0.3s;
+            }
+            
+            .remove-item:hover {
+                background: #cc0000;
+            }
+            
+            .order-success {
+                text-align: center;
+                padding: 4rem 2rem;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            
+            .success-icon {
+                font-size: 5rem;
+                color: #4caf50;
+                margin-bottom: 2rem;
+            }
+            
+            .order-id {
+                background: #f5f5f5;
+                padding: 1rem;
+                border-radius: 8px;
+                font-family: monospace;
+                font-size: 1.2rem;
+                margin: 1.5rem 0;
+            }
+            
+            .success-details {
+                background: white;
+                padding: 2rem;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+                margin: 2rem 0;
+                text-align: left;
+            }
+            
+            .delivery-estimate {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                margin-top: 1rem;
+                color: #1a237e;
+            }
+            
+            .success-actions {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                margin-top: 2rem;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
